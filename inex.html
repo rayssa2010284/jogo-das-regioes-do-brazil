@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <title>Jogo das Regiões do Brasil</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            text-align: center;
+            padding: 20px;
+        }
+        h1 {
+            color: #2e8b57;
+        }
+        .region {
+            margin: 10px 0;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            background-color: #2e8b57;
+            color: white;
+            border-radius: 5px;
+        }
+        #result {
+            margin-top: 20px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Jogo das Regiões do Brasil</h1>
+    <p>Qual região do Brasil você quer aprender?</p>
+    <div class="region">
+        <button onclick="mostrarRegiao('Norte')">Norte</button>
+        <button onclick="mostrarRegiao('Nordeste')">Nordeste</button>
+        <button onclick="mostrarRegiao('Centro-Oeste')">Centro-Oeste</button>
+        <button onclick="mostrarRegiao('Sudeste')">Sudeste</button>
+        <button onclick="mostrarRegiao('Sul')">Sul</button>
+    </div>
+    <div id="result"></div>
+
+    <script>
+        const regioes = {
+            'Norte': 'A Região Norte inclui estados como Amazonas, Pará, Acre, Rondônia, Roraima, Amapá e Tocantins.',
+            'Nordeste': 'A Região Nordeste inclui estados como Bahia, Pernambuco, Ceará, Maranhão, Paraíba, entre outros.',
+            'Centro-Oeste': 'A Região Centro-Oeste inclui Goiás, Mato Grosso, Mato Grosso do Sul e o Distrito Federal.',
+            'Sudeste': 'A Região Sudeste inclui São Paulo, Rio de Janeiro, Minas Gerais e Espírito Santo.',
+            'Sul': 'A Região Sul inclui Paraná, Santa Catarina e Rio Grande do Sul.'
+        };
+
+        function mostrarRegiao(nome) {
+            const resultado = document.getElementById('result');
+            resultado.innerHTML = regioes[nome];
+        }
+    </script>
+</body>
+</html>

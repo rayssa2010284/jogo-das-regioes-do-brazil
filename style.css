@@ -1,0 +1,51 @@
+/* Estilo geral do corpo da página */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  padding: 20px;
+}
+
+/* Região Norte */
+.regiao-norte {
+  background-color: #4CAF50; /* verde */
+  color: white;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+/* Região Nordeste */
+.regiao-nordeste {
+  background-color: #FF5722; /* laranja */
+  color: white;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+/* Região Centro-Oeste */
+.regiao-centro-oeste {
+  background-color: #2196F3; /* azul */
+  color: white;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+/* Região Sudeste */
+.regiao-sudeste {
+  background-color: #FFC107; /* amarelo */
+  color: black;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+/* Região Sul */
+.regiao-sul {
+  background-color: #9C27B0; /* roxo */
+  color: white;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
